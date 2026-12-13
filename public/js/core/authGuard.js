@@ -1,5 +1,5 @@
 /**
- * LUXORA Auth Guard — Syncs Supabase session with Navbar & Page Access
+ * AIVESTARA Auth Guard — Syncs Supabase session with Navbar & Page Access
  */
 (function () {
   let currentAuth = {

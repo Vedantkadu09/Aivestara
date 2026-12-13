@@ -15,7 +15,7 @@ const router = express.Router();
 router.get('/health', (_req, res) => {
   res.json({
     status: 'ok',
-    service: 'LUXORA API',
+    service: 'AIVESTARA API',
     environment: env.nodeEnv,
     supabaseConfigured: isSupabaseConfigured(),
     supabaseAdminConfigured: isSupabaseAdminConfigured(),
@@ -32,7 +32,7 @@ router.get('/config', (_req, res) => {
   const configured = isSupabaseConfigured();
 
   res.json({
-    appName: 'LUXORA',
+    appName: 'AIVESTARA',
     supabaseConfigured: configured,
     supabaseUrl: configured ? env.supabaseUrl : null,
     supabaseAnonKey: configured ? env.supabaseAnonKey : null,

@@ -194,7 +194,7 @@ User query: "${query.replace(/"/g, '\\"')}"`;
       }
       extractedFilters = { ...fallbackFilters, ...cleanAiFilters };
       mode = 'gemini';
-      note = `Parsed using ${env.aiModel} and executed against live LUXORA active listings.`;
+      note = `Parsed using ${env.aiModel} and executed against live AIVESTARA active listings.`;
     } catch (err) {
       note = `AI extraction fell back to structured parser (${err.message}).`;
     }
@@ -235,7 +235,7 @@ async function generatePropertyDescription(payload = {}) {
       ? `Monthly Rent: INR ${payload.monthlyRent || 'Not specified'}`
       : `Asking Price: INR ${payload.askingPrice || 'Not specified'}`;
 
-  const prompt = `Write a refined, factual, professional real-estate listing description (2 concise paragraphs, 90-140 words total) for LUXORA.
+  const prompt = `Write a refined, factual, professional real-estate listing description (2 concise paragraphs, 90-140 words total) for AIVESTARA.
 STRICT RULES:
 - Use ONLY the facts provided below. Do NOT invent prices, RERA numbers, schools, or unmentioned amenities.
 - Do not use hype emojis or ALL CAPS.
@@ -319,10 +319,10 @@ function computePriceInsights(subjectProperty, comparableRows) {
     percentDiffFromAvg,
     dataBasis:
       comparableCount > 0
-        ? `Calculated from ${comparableCount} active ${subjectProperty.listing_type} ${subjectProperty.category} listing(s) in ${subjectProperty.city} on LUXORA.`
+        ? `Calculated from ${comparableCount} active ${subjectProperty.listing_type} ${subjectProperty.category} listing(s) in ${subjectProperty.city} on AIVESTARA.`
         : `No other active ${subjectProperty.listing_type} ${subjectProperty.category} comparables exist in ${subjectProperty.city} yet.`,
     disclaimer:
-      'Informational statistical summary based solely on active LUXORA listings — not a certified market valuation or appraisal.',
+      'Informational statistical summary based solely on active AIVESTARA listings — not a certified market valuation or appraisal.',
   };
 }
 
@@ -356,7 +356,7 @@ async function getPropertyPriceInsights(propertyId) {
 
   if (isAiConfigured()) {
     try {
-      const prompt = `Provide a brief 2-sentence factual commentary on these LUXORA property pricing metrics without inventing external market data or claiming this is an official appraisal:
+      const prompt = `Provide a brief 2-sentence factual commentary on these AIVESTARA property pricing metrics without inventing external market data or claiming this is an official appraisal:
 ${JSON.stringify(metrics)}`;
       aiSummary = await callGemini(prompt);
       note = `Insight summary generated with ${env.aiModel}.`;
@@ -455,7 +455,7 @@ async function getBuyerRecommendations({ buyerProfile, preferences = {} }) {
         areaSqft: m.property.area_sqft,
         matchReasons: m.reasons,
       }));
-      const prompt = `Summarize in 3 concise bullet points why these real LUXORA listings fit the buyer's preferences (${JSON.stringify(
+      const prompt = `Summarize in 3 concise bullet points why these real AIVESTARA listings fit the buyer's preferences (${JSON.stringify(
         { targetCity, targetType, targetCategory, maxBudget, targetBhk, notes }
       )}). Use only the provided listings:\n${JSON.stringify(compact)}`;
       aiOverview = await callGemini(prompt);
@@ -506,7 +506,7 @@ async function smartCompareProperties(rawIds) {
     amenities: p.amenities,
   }));
 
-  const prompt = `Compare these LUXORA properties objectively in 3-4 concise bullet points (value per sq. ft., space/layout, location, and amenities). Use ONLY the provided data and do not invent prices:\n${JSON.stringify(
+  const prompt = `Compare these AIVESTARA properties objectively in 3-4 concise bullet points (value per sq. ft., space/layout, location, and amenities). Use ONLY the provided data and do not invent prices:\n${JSON.stringify(
     compact
   )}`;
 

@@ -1,5 +1,5 @@
 /**
- * LUXORA Browser Supabase Client (Plain Vanilla JS)
+ * AIVESTARA Browser Supabase Client (Plain Vanilla JS)
  * Fetches only public client config from /api/config.
  */
 (function () {

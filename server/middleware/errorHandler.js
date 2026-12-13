@@ -37,7 +37,7 @@ function errorHandler(err, req, res, _next) {
   const isServerError = statusCode >= 500;
 
   if (isServerError) {
-    console.error('[LUXORA Server Error]', err);
+    console.error('[AIVESTARA Server Error]', err);
   }
 
   return res.status(statusCode).json({

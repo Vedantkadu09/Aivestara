@@ -1,5 +1,5 @@
 /**
- * LUXORA Authenticated API Client (Vanilla JS)
+ * AIVESTARA Authenticated API Client (Vanilla JS)
  */
 (function () {
   async function request(path, options = {}) {

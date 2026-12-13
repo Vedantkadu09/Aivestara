@@ -1,5 +1,5 @@
 /**
- * LUXORA Onboarding Page Controller (Vanilla JS)
+ * AIVESTARA Onboarding Page Controller (Vanilla JS)
  */
 (function () {
   function showAlert(type, msg) {
@@ -79,7 +79,7 @@
       try {
         await window.LuxoraAPI.post('/api/profile/onboarding', payload);
         await window.LuxoraAuth.refreshAuthState();
-        window.LuxoraUI.showToast('Profile setup complete! Welcome to LUXORA.');
+        window.LuxoraUI.showToast('Profile setup complete! Welcome to AIVESTARA.');
         const dest = window.LuxoraAuth.getDashboardPath(selectedRole);
         window.setTimeout(() => {
           window.location.href = dest;

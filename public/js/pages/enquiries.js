@@ -1,5 +1,5 @@
 /**
- * LUXORA Enquiries Page Controller (Buyer & Seller Views, Vanilla JS)
+ * AIVESTARA Enquiries Page Controller (Buyer & Seller Views, Vanilla JS)
  */
 (function () {
   let activeStatus = 'all';

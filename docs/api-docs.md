@@ -1,4 +1,4 @@
-# LUXORA — REST API Documentation
+# AIVESTARA — REST API Documentation
 
 All API routes are mounted under `/api`. Protected endpoints require a valid Supabase Auth JWT in the `Authorization: Bearer <access_token>` header.
 

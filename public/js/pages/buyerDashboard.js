@@ -1,5 +1,5 @@
 /**
- * LUXORA Buyer Dashboard Controller (Vanilla JS)
+ * AIVESTARA Buyer Dashboard Controller (Vanilla JS)
  */
 (function () {
   function renderPropertySection(containerId, items, emptyTitle, emptyDesc) {
@@ -57,7 +57,7 @@
       container.innerHTML = `
         <div class="empty-state-card">
           <h3>No Enquiries Sent Yet</h3>
-          <p>When you enquire about a property on LUXORA, your enquiry history and seller responses will appear here.</p>
+          <p>When you enquire about a property on AIVESTARA, your enquiry history and seller responses will appear here.</p>
           <a href="/explore" class="btn btn-outline btn-sm">Browse Listings</a>
         </div>
       `;
@@ -177,7 +177,7 @@
         'buyer-recent-grid',
         data.recentlyViewed,
         'No Recently Viewed Properties',
-        'Properties you open on LUXORA will be tracked here for quick access.'
+        'Properties you open on AIVESTARA will be tracked here for quick access.'
       );
       renderPropertySection(
         'buyer-saved-grid',

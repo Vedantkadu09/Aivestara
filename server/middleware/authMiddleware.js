@@ -28,7 +28,7 @@ async function requireAuth(req, res, next) {
     if (profile && profile.is_active === false) {
       return res.status(403).json({
         error: 'AccountDisabledError',
-        message: 'Your LUXORA account has been deactivated. Contact support.',
+        message: 'Your AIVESTARA account has been deactivated. Contact support.',
       });
     }
 

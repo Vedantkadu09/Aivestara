@@ -1,5 +1,5 @@
 /**
- * LUXORA Login Overlay Controller (Vanilla JS + Real Supabase Auth)
+ * AIVESTARA Login Overlay Controller (Vanilla JS + Real Supabase Auth)
  */
 (function () {
   let activeMode = 'signin'; // 'signin' | 'signup' | 'forgot'
@@ -88,13 +88,13 @@
       if (els.metaRow) els.metaRow.hidden = true;
       if (els.title) els.title.textContent = 'Create Your Account';
       if (els.subtitle) {
-        els.subtitle.textContent = 'Join LUXORA to explore properties or list your own.';
+        els.subtitle.textContent = 'Join AIVESTARA to explore properties or list your own.';
       }
       if (els.passwordInput) els.passwordInput.autocomplete = 'new-password';
       setLoading(false, 'Create Account');
     } else {
       if (els.metaRow) els.metaRow.hidden = false;
-      if (els.title) els.title.textContent = 'Welcome to LUXORA';
+      if (els.title) els.title.textContent = 'Welcome to AIVESTARA';
       if (els.subtitle) {
         els.subtitle.textContent = 'Sign in to access curated residences and PropTech AI tools.';
       }

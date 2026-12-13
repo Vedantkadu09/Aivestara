@@ -22,7 +22,7 @@ test('Milestone 12 End-to-End RBAC, Error Handling & 18-Page Route tests', async
   const { server, baseUrl } = await startTestServer();
   t.after(() => server.close());
 
-  await t.test('All 18+ LUXORA frontend page routes return HTTP 200', async () => {
+  await t.test('All 18+ AIVESTARA frontend page routes return HTTP 200', async () => {
     const routes = [
       '/',
       '/buyer-dashboard',

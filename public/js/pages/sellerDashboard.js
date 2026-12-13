@@ -1,5 +1,5 @@
 /**
- * LUXORA Seller Dashboard Controller (Vanilla JS)
+ * AIVESTARA Seller Dashboard Controller (Vanilla JS)
  */
 (function () {
   function renderRecentListings(listings) {

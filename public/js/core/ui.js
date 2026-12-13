@@ -1,5 +1,5 @@
 /**
- * LUXORA Shared UI Components & Formatting Helpers (Vanilla JS)
+ * AIVESTARA Shared UI Components & Formatting Helpers (Vanilla JS)
  */
 (function () {
   const NAV_ITEMS = [
@@ -11,15 +11,15 @@
 
   function getLogoMarkup() {
     return `
-      <a class="brand-link" href="/" aria-label="LUXORA Home">
+      <a class="brand-link" href="/" aria-label="AIVESTARA Home">
         <img
           src="/assets/images/luxora-logo-symbol.svg"
-          alt="LUXORA Emblem"
+          alt="AIVESTARA Emblem"
           class="brand-logo-img"
           width="36"
           height="36"
         />
-        <span class="brand-wordmark">LUXORA</span>
+        <span class="brand-wordmark">AIVESTARA</span>
       </a>
     `;
   }
@@ -187,7 +187,7 @@
           <div>
             ${getLogoMarkup()}
             <p class="footer-brand-desc">
-              LUXORA is an intelligent real-estate marketplace built for discerning buyers,
+              AIVESTARA is an intelligent real-estate marketplace built for discerning buyers,
               property owners, and modern urban portfolios.
             </p>
           </div>
@@ -217,7 +217,7 @@
           </div>
         </div>
         <div class="footer-bottom">
-          <span>&copy; ${year} LUXORA PropTech. All rights reserved.</span>
+          <span>&copy; ${year} AIVESTARA PropTech. All rights reserved.</span>
           <span>Powered by Supabase &amp; PropTech AI</span>
         </div>
       </div>

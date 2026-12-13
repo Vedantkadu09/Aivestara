@@ -1,5 +1,5 @@
 /**
- * LUXORA Property Comparison Controller (Vanilla JS)
+ * AIVESTARA Property Comparison Controller (Vanilla JS)
  */
 (function () {
   function renderEmptyCompare() {

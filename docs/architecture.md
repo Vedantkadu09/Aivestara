@@ -1,4 +1,4 @@
-# LUXORA — System Architecture
+# AIVESTARA — System Architecture
 
 ## 1. Technology Stack
 

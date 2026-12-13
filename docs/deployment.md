@@ -1,8 +1,8 @@
-# LUXORA — Deployment & DevOps Guide
+# AIVESTARA — Deployment & DevOps Guide
 
 ## 1. Architecture Overview for Production
 
-LUXORA runs as a single **Node.js + Express.js** service (`server/server.js`) that serves:
+AIVESTARA runs as a single **Node.js + Express.js** service (`server/server.js`) that serves:
 - Static frontend pages and assets (`public/`)
 - Backend REST APIs (`/api/*`)
 - Integration with managed **Supabase** (Auth + Google OAuth + PostgreSQL + Storage) and optional **Google Gemini API**

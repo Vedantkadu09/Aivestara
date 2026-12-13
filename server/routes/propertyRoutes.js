@@ -84,7 +84,7 @@ router.post('/:id/report', requireAuth, async (req, res, next) => {
       reason: req.body?.reason,
     });
     res.status(201).json({
-      message: 'Listing reported to LUXORA moderation team.',
+      message: 'Listing reported to AIVESTARA moderation team.',
       report,
     });
   } catch (err) {

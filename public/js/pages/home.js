@@ -1,5 +1,5 @@
 /**
- * LUXORA Homepage Controller (Vanilla JS)
+ * AIVESTARA Homepage Controller (Vanilla JS)
  */
 (function () {
   const FEATURED_SHOWCASE = [

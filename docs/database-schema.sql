@@ -1,5 +1,5 @@
 -- ============================================================
--- LUXORA — Supabase PostgreSQL Database Schema & RLS Policies
+-- AIVESTARA — Supabase PostgreSQL Database Schema & RLS Policies
 -- Safe to run / re-run in Supabase SQL Editor.
 -- ============================================================
 

@@ -1,5 +1,5 @@
 /**
- * LUXORA Admin Dashboard Controller (Vanilla JS)
+ * AIVESTARA Admin Dashboard Controller (Vanilla JS)
  */
 (function () {
   let activeTab = 'users';

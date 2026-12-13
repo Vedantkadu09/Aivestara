@@ -1,5 +1,5 @@
 /**
- * LUXORA My Listings Page Controller (Vanilla JS)
+ * AIVESTARA My Listings Page Controller (Vanilla JS)
  */
 (function () {
   let activeStatus = 'all';

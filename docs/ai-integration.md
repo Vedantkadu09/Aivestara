@@ -1,8 +1,8 @@
-# LUXORA — PropTech AI Integration Documentation
+# AIVESTARA — PropTech AI Integration Documentation
 
 ## Overview
 
-All AI capabilities in LUXORA are implemented strictly on the Express backend (`server/modules/ai/aiService.js`) so API keys (`AI_API_KEY`) never reach browser JavaScript.
+All AI capabilities in AIVESTARA are implemented strictly on the Express backend (`server/modules/ai/aiService.js`) so API keys (`AI_API_KEY`) never reach browser JavaScript.
 
 ## Environment Setup
 
@@ -28,6 +28,6 @@ When `AI_API_KEY` is not set:
 3. **AI Property Description Generator (`POST /api/ai/description`, Seller-only)**
    - Drafts factual listing descriptions strictly from the seller's entered fields without inventing prices or RERA IDs.
 4. **Property Price Insights (`GET /api/ai/insights/:propertyId`)**
-   - Calculates price per sq. ft., city/category averages, and min/max range solely from active LUXORA listings with a non-appraisal disclaimer.
+   - Calculates price per sq. ft., city/category averages, and min/max range solely from active AIVESTARA listings with a non-appraisal disclaimer.
 5. **Smart Property Comparison (`POST /api/ai/compare`)**
    - Generates an objective side-by-side comparison across 2–4 active listings.

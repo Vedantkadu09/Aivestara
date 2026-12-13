@@ -66,7 +66,7 @@ async function createNotification(db, { userId, type, title, body, link = '' }) 
   });
 
   if (error) {
-    console.error('[LUXORA Notification Insert Error]', error.message);
+    console.error('[AIVESTARA Notification Insert Error]', error.message);
   }
 }
 

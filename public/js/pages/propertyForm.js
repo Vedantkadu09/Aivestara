@@ -1,5 +1,5 @@
 /**
- * LUXORA Shared Property Listing Form Controller (Add & Edit Modes, Vanilla JS)
+ * AIVESTARA Shared Property Listing Form Controller (Add & Edit Modes, Vanilla JS)
  */
 (function () {
   const STANDARD_AMENITIES = [

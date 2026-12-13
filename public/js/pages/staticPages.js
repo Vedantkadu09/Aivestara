@@ -1,5 +1,5 @@
 /**
- * LUXORA Static Pages Controller (About, Contact, Reset Password, 404 — CSP-safe external JS)
+ * AIVESTARA Static Pages Controller (About, Contact, Reset Password, 404 — CSP-safe external JS)
  */
 (function () {
   async function initResetPasswordPage() {
@@ -31,7 +31,7 @@
         if (error) throw error;
 
         alertBox.className = 'auth-alert auth-alert--success';
-        alertBox.textContent = 'Password updated successfully! Redirecting to LUXORA...';
+        alertBox.textContent = 'Password updated successfully! Redirecting to AIVESTARA...';
         alertBox.hidden = false;
         window.setTimeout(() => {
           window.location.href = '/';
@@ -53,7 +53,7 @@
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       form.reset();
-      window.LuxoraUI.showToast('Thank you — your message has been noted by the LUXORA desk.');
+      window.LuxoraUI.showToast('Thank you — your message has been noted by the AIVESTARA desk.');
     });
   }
 

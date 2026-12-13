@@ -1,6 +1,6 @@
-# LUXORA — AI-Powered Real Estate Marketplace & Property Management Platform
+# AIVESTARA — AI-Powered Real Estate Marketplace & Property Management Platform
 
-**LUXORA** is a full-stack PropTech web application where property owners can list residential, commercial, and land properties for sale or rent, and buyers can discover, compare, shortlist, and enquire about listings through an intelligent marketplace.
+**AIVESTARA** is a full-stack PropTech web application where property owners can list residential, commercial, and land properties for sale or rent, and buyers can discover, compare, shortlist, and enquire about listings through an intelligent marketplace.
 
 ---
 
@@ -83,7 +83,7 @@ npm test
 
 - **Milestone 0:** Workspace inspection & GitHub repository connection
 - **Milestone 1:** Architecture finalization, Express skeleton & Supabase schema
-- **Milestone 2:** LUXORA branding, custom CSS design system, navbar, footer & homepage
+- **Milestone 2:** AIVESTARA branding, custom CSS design system, navbar, footer & homepage
 - **Milestone 3:** Supabase Auth modal, password reset & Google OAuth integration
 - **Milestone 4:** User profiles, Buyer/Seller onboarding, avatar upload & RBAC middleware
 - **Milestone 5:** Buyer Dashboard & multi-criteria property exploration

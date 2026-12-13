@@ -1,5 +1,5 @@
 /**
- * LUXORA Property Exploration Page Controller (Vanilla JS)
+ * AIVESTARA Property Exploration Page Controller (Vanilla JS)
  */
 (function () {
   const FILTER_FIELDS = [

@@ -1,8 +1,8 @@
-# LUXORA — Testing Documentation
+# AIVESTARA — Testing Documentation
 
 ## Running the Automated Test Suite
 
-LUXORA uses Node.js's built-in test runner (`node --test`) and `node:assert/strict` with zero heavy external test frameworks.
+AIVESTARA uses Node.js's built-in test runner (`node --test`) and `node:assert/strict` with zero heavy external test frameworks.
 
 Run all tests from `D:\Luxora`:
 

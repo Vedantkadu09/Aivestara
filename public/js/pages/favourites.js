@@ -1,5 +1,5 @@
 /**
- * LUXORA Favourites Page Controller (Vanilla JS)
+ * AIVESTARA Favourites Page Controller (Vanilla JS)
  */
 (function () {
   function renderEmptyState() {

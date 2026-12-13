@@ -22,7 +22,7 @@ test('Milestone 3 Auth & Config API tests', async (t) => {
     assert.equal(res.status, 200);
     const body = await res.json();
     assert.equal(body.status, 'ok');
-    assert.equal(body.service, 'LUXORA API');
+    assert.equal(body.service, 'AIVESTARA API');
     assert.equal(typeof body.supabaseConfigured, 'boolean');
   });
 
@@ -30,7 +30,7 @@ test('Milestone 3 Auth & Config API tests', async (t) => {
     const res = await fetch(`${baseUrl}/api/config`);
     assert.equal(res.status, 200);
     const body = await res.json();
-    assert.equal(body.appName, 'LUXORA');
+    assert.equal(body.appName, 'AIVESTARA');
     assert.equal('supabaseServiceRoleKey' in body, false);
     assert.equal('aiApiKey' in body, false);
   });

@@ -1,5 +1,5 @@
 /**
- * LUXORA Property Details & Image Gallery Controller (Vanilla JS)
+ * AIVESTARA Property Details & Image Gallery Controller (Vanilla JS)
  */
 (function () {
   let galleryImages = [];
@@ -73,7 +73,7 @@
   function renderPropertyDetails(property, similarProperties) {
     initGallery(property);
 
-    document.title = `${property.title} — LUXORA`;
+    document.title = `${property.title} — AIVESTARA`;
     document.getElementById('detail-listing-type').textContent =
       property.listing_type === 'rent' ? 'For Rent' : 'For Sale';
     document.getElementById('detail-category').textContent =
@@ -124,7 +124,7 @@
     document.getElementById('detail-seller-name').textContent =
       property.seller?.full_name || 'Verified Property Owner';
     document.getElementById('detail-seller-city').textContent =
-      property.seller?.city ? `Based in ${property.seller.city}` : 'LUXORA Seller';
+      property.seller?.city ? `Based in ${property.seller.city}` : 'AIVESTARA Seller';
     document.getElementById('detail-contact-info').textContent =
       property.contact_info || 'Submit enquiry form below';
 

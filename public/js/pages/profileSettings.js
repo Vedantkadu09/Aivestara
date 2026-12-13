@@ -1,5 +1,5 @@
 /**
- * LUXORA Profile & Account Settings Controller (Vanilla JS)
+ * AIVESTARA Profile & Account Settings Controller (Vanilla JS)
  */
 (function () {
   function setAlert(id, type, message) {

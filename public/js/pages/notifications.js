@@ -1,5 +1,5 @@
 /**
- * LUXORA Notifications Page Controller (Vanilla JS)
+ * AIVESTARA Notifications Page Controller (Vanilla JS)
  */
 (function () {
   function renderNotifications(items) {
