@@ -90,15 +90,11 @@
     return params;
   }
 
-  function renderEmptyState(supabaseReady) {
-    const message = supabaseReady
-      ? 'No active properties matched your filters right now. Try adjusting your budget, area, or city.'
-      : 'Supabase database tables are not configured yet. Configure .env and run docs/database-schema.sql to load live listings.';
-
+  function renderEmptyState() {
     return `
       <div class="empty-state-card" style="grid-column: 1 / -1;">
         <h3>No Matching Properties Found</h3>
-        <p>${message}</p>
+        <p>No matching properties found. Try changing your search.</p>
         <button type="button" class="btn btn-outline" id="empty-reset-btn">Clear Filters</button>
       </div>
     `;
@@ -177,7 +173,10 @@
   async function loadProperties(page = 1, { recordHistory = false } = {}) {
     const grid = document.getElementById('explore-results-grid');
     const countEl = document.getElementById('explore-results-count');
+    const banner = document.getElementById('ai-search-banner');
     if (!grid || !countEl) return;
+
+    if (banner) banner.hidden = true;
 
     const params = buildParamsFromForm(page);
     const queryStr = params.toString();
@@ -246,12 +245,6 @@
 
       const params = buildParamsFromForm(1);
       renderActiveFilterPills(params);
-
-      if (banner) {
-        banner.hidden = false;
-        banner.className = `auth-alert ${res.aiConfigured ? 'auth-alert--success' : 'auth-alert--info'}`;
-        banner.textContent = `${res.mode === 'gemini' ? 'Gemini AI Search' : 'Structured Search Fallback'}: ${res.note}`;
-      }
 
       countEl.textContent = `${res.total} active ${res.total === 1 ? 'property' : 'properties'} matched`;
       if (!res.items || res.items.length === 0) {
